@@ -1,0 +1,25 @@
+.navbar {
+  width: 100%;
+  padding: 10px 20px;
+  background-color: purple;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+li {
+  padding: 5px 13px;
+  border: 1px solid purple;
+}
+
+li:hover {
+  border: 1px solid palevioletred;
+  padding: 5px 13px;
+}
